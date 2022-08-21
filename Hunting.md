@@ -1,0 +1,1 @@
+FoxyRecon let you pull out indicators from a web page, making them ready for investigations and analysis. FoxyRecon allows you also to download them in CSV file for future analysis.
