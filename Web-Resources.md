@@ -1,3 +1,5 @@
+The following table shows the web resources included in FoxyRecon. 
+
 |Tool|Domain|IP|URL|Hash|Email|CVE|
 |----|:-:|:-:|:-:|:-:|:-:|:-:|
 |[URLVoid](https://urlvoid.com/)|:heavy_check_mark:| - | - | - | - | - |
