@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.github.com/VincenzoCaputo/FoxyRecon/main/images/foxyrecon.png" width="200" height="200" />
+  <img src="https://raw.github.com/VincenzoCaputo/FoxyRecon/main/._media/foxyrecon.png" width="200" height="200" />
 </p>
 Welcome to the FoxyRecon wiki!
 
