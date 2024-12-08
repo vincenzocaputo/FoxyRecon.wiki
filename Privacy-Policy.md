@@ -1,0 +1,3 @@
+FoxyRecon **does not collect any information from the user or track usage in any way**. However, when a user submits indicators or other data to external web resources integrated into the extension, this data will be sent to those third-party services, **outside of FoxyRecon’s control**. The data submitted will be handled in accordance with the terms of service of the web resources selected by the user for analysis.
+
+**We recommend that users review the terms of service of the web resources they choose to use and avoid submitting any personal information.**
